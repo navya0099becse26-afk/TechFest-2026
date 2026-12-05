@@ -1,7 +1,7 @@
 # Introduction to Web Technologies (26CSE0106) - Practical Programs
 
 **Navya Jain** | Roll No. 2610990099 | Group G-16 | B.E. (CSE), Chitkara University, Punjab
-Submitted to: Dr. Abhishek Khanna
+Submitted to: Dr. Kamal Dhanda
 
 One folder per experiment. All programs use **HTML and CSS only (no JavaScript)**.
 Open any `index.html` in a browser (or with the VS Code Live Server extension).
