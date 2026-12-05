@@ -1,6 +1,6 @@
 # Introduction to Web Technologies (26CSE0106) - Practical Programs
 
-**Rahul Kakwani** | Roll No. 2610990058 | Group G-10 | B.E. (CSE), Chitkara University, Punjab
+**Navya Jain** | Roll No. 2610990099 | Group G-16 | B.E. (CSE), Chitkara University, Punjab
 Submitted to: Dr. Abhishek Khanna
 
 One folder per experiment. All programs use **HTML and CSS only (no JavaScript)**.
